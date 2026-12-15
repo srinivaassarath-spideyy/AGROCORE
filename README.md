@@ -8,6 +8,19 @@ The project originated as a college agricultural automation prototype. This rele
 
 > **Research status:** Synthetic model and controller benchmarks; no field validation of V2, measured water savings, or certification of pump safety. The dashboard and intelligence API do not actuate hardware.
 
+
+## Dashboard Preview
+
+### Digital Twin
+![AGROCORE Digital Twin](docs/screenshots/digital-twin.png)
+
+### Intelligence Lab
+![AGROCORE Intelligence Lab](docs/screenshots/intelligence-lab.png)
+
+### Engineering Benchmarks
+![AGROCORE Engineering Benchmarks](docs/screenshots/engineering-benchmarks.png)
+
+
 ## Highlights
 
 - **Guarded irrigation:** shared-pump wet-zone protection, moisture hysteresis, invalid/stale sample rejection, runtime cutoff, latched timeout and cooldown.
